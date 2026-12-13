@@ -1,5 +1,7 @@
 # MH370 18:25 to 18:28 UTC SATCOM log-on: what the BTOs and BFOs can and cannot tell apart
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162534.svg)](https://doi.org/10.5281/zenodo.25162534)
+
 Status: two rounds of blind clean-room AI referee review (`referee/R1_REFEREE_REPORT.md`, `referee/R2_REFEREE_REPORT.md`,
 `referee/RESPONSE.md`): R1 REVISE with 3 fatal items, all addressed; R2 REVISE with no fatal items. R2's non-fatal fixes are applied
 here and were not re-reviewed. Not peer-reviewed. The pre-registration is FREEZE.md, which is unchanged and is an author-reported internal freeze with

@@ -1,0 +1,25 @@
+# Amendments and disclosures after FREEZE.md (dated correction ledger)
+
+FREEZE.md is the archival pre-registration. It is reproduced unchanged; its parent-relative paths (`../code/model.py`,
+`../raw/web/...`) refer to the original working directory, and in this repository the forward model is `code/model.py`, an unchanged copy.
+All times are 2026-12-13, US Eastern. Each entry says whether it changes the frozen analysis (models, priors, data sets,
+thresholds) or adds something beside it. Nothing frozen was edited. Everything after B2 is post hoc.
+
+| id | time | type | what and why |
+|---|---|---|---|
+| B1 | ~09:50 | computation, before any real-data likelihood | The 1 s trajectory integrator was replaced by an exact analytic integral for piecewise constant-rate turns (machine load). Agreement on 3,000 draws per hypothesis: BFO 0.000 Hz, BTO ≤ 0.004 µs, ≤ 0.101 µs for the descent cases (`code/test_predict.py`, which now asserts 0.01 Hz / 0.2 µs). No model change. |
+| B2 | ~09:56 | computation | A memory guard on the shared machine killed the first control runs. The banks were moved to memory-mapped float32 and the evidence is streamed in chunks; predictions are centred before whitening. Controls were split into one job per generator. No model change. |
+| D1 | 09:56-09:57 | disclosure | Two timing tests of the B2 code evaluated the real data. They printed ln Z on D1 for H0 (−72.0, twice) and H1 (−53.9), which together imply ln B(H1:H0) ≈ 18 before C1 had finished. Nothing frozen was changed afterwards. |
+| D2 | 10:12-10:17 | disclosure | The order the freeze required (C2, C1, then real data) was only partly kept. The 7 Hz C1 finished at 10:12:43 and the real-data run started at 10:12:58. The 4.3 Hz repeat finished at 10:17:34, after that start. |
+| B3 | 10:20 | frozen stability rule applied | For H3 only D1 exceeded the ±0.3 tolerance: the two 10^6 banks differed by 0.348 (D1) and 0.250 (D3). They were pooled to 2×10^6 as the freeze requires. Pooling is not an independent recheck, and R1 showed it was not enough (see A6). |
+| B4 | 10:25 | post hoc, after reading DSTG | Request BTO σ 62 µs (DSTG §5.2, R600) and a 25 Hz BFO bias prior (DSTG §5.3) added as sensitivities (`code/posthoc.py`). |
+| B5 | 10:20-10:25 | post hoc | Diagnostics: conditional separability (18:27 minus 18:28 burst means > 20 Hz), the H0 false-alarm tail, P(climb), P(offset starts before 18:25:27). |
+| A5 | ~11:00 | post hoc, response to referee R1 | Time-correlated BFO errors: correlation ρ inside the 18:27 cluster (3 bursts) and the 18:28 cluster (2 bursts), with ρ = 0.75 as an illustration (`lib.cov(rho=...)`). |
+| A6 | ~11:00 | post hoc, response to R1 FATAL 3 | Replicated, adaptive, defensive importance sampling (`code/isrep.py`) for every hypothesis in 16 settings. 4 × 2×10^5 draws per entry; SE and ESS reported, and entries with SE > 0.1 or ESS < 200 are bracketed. Two-bank stability and ESS over the whole frozen grid are reported (`code/diag.py`). All headline numbers now use A6. The descent values at 4.3 Hz changed by 1.6 to 4.0 units. |
+| A7 | ~11:00 | post hoc, response to R1 FATAL 2 | Matched separability controls at the revised noise: D1 at 62 µs, D1 at 62 µs with ρ = 0.75, and D3 at 62 µs with a 25 Hz bias. 200 data sets per generator (reduced from the frozen 500 because of machine load; H4H and H5 not generated) (`code/matched.py`). |
+| A8 | ~11:00 | post hoc, response to R1 NON-FATAL 4 | Broad radar prior (position σ 30 km, track σ 10°, speed σ 40 kt) and a recovered 18:25:34 BTO (51,700 − 5 × 7,820 = 12,600 µs, σ 43 µs, DSTG §5.2; the 273 Hz BFO stays excluded), both evaluated with A6. Achieved vs target offset and completion probability (`code/diag.py`). |
+| A9 | ~11:00 | interpretation, response to R1 FATAL 1 | RESULT and README now give the literal frozen pair decisions first (`code/pairs.py`). The straight-flight argument is labelled exploratory. Descent and turn statements are conditional and name the comparator. H1/H3V is reported as an interpretable pair. |
+| A10 | ~11:00 | reproduction, response to R1 NON-FATAL 6 | The control cache is keyed by NREAL and a code hash. Gates abort the run (forward-model tests, C2, integrator tolerance). C1 records PASS / FAIL / "insufficient samples". Run metadata goes to `results/run_meta.json`. |
+| A11 | ~13:00 | reporting and reproduction, response to referee R2 (no FATAL items) | Wording narrowed and numbers corrected (R2 §4, §3h). No new hypotheses or analyses. The IS table shows H4 as the reference, with no self-comparison SE, and applies the resolution rule to the contrast. The pair table prints rates to 0.1% with its counts and C1 status. The runner gains `FRESH=1` (move outputs aside and recompute) and writes C1 status to run_meta.json. `code/production_meta.py` records what is and is not on record for the shipped files. Note: the importance-sampling estimator used for the real-data headline numbers is itself post hoc (A6); the frozen elements are the hypotheses, the likelihood and the decision rule. |
+
+The previous RESULT (before R1) is kept as archive/RESULT_v1_pre_R1.md; its numbers are superseded where A6 differs.

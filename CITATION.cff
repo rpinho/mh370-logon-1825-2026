@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below."
+title: "MH370 18:25 to 18:28 UTC SATCOM log-on: which hypotheses the BTOs and BFOs can and cannot tell apart"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+date-released: 2026-12-13
+version: "1.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/rpinho/mh370-logon-1825-2026"
+keywords:
+  - MH370
+  - Inmarsat
+  - burst frequency offset
+  - burst timing offset
+  - Bayes factor

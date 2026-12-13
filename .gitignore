@@ -1,0 +1,10 @@
+banks/
+banks_prev_*/
+results_prev_*/
+results/lock_*
+results/lnz_*.npy
+results/ysim_*.npy
+results/matched/
+__pycache__/
+*.pdf
+_referee_audit/

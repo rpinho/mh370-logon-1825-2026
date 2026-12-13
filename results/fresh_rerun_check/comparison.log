@@ -1,0 +1,63 @@
+real.json identical
+posthoc_dstg.json identical
+c2_result.json identical
+diag bank_stability_grid identical
+diag D1_H1 identical
+diag D3_H1 identical
+diag D2_H4_A_q05_50_95 identical
+diag D2_H4_A_best identical
+diag D2_H5_A_q05_50_95 identical
+diag D2_H5_A_best identical
+diag top200k_omitted_mass_D1 identical
+diag top200k_omitted_mass_D3 identical
+diag conditional_separability_posthoc differs
+diag s7_H0gen_max_lnB_any_alt differs
+diag s43_H0gen_max_lnB_any_alt differs
+isrep D1_7_31__H0.json identical -72.01961003647466 -72.01961003647466
+isrep D1_7_31__H1.json identical -53.86741058983949 -53.86741058983949
+isrep D1_7_31__H2.json identical -59.963522610401455 -59.963522610401455
+isrep D1_7_31__H3.json identical -72.82251234567367 -72.82251234567367
+isrep D1_7_31__H3V.json identical -56.51890637047141 -56.51890637047141
+isrep D1_7_31__H4.json identical -55.4906547301954 -55.4906547301954
+isrep D1_7_31__H4H.json identical -72.33060230160876 -72.33060230160876
+isrep D1_7_31__H5.json identical -51.97344936554972 -51.97344936554972
+isrep D1_7_31_r75__H0.json identical -59.56902694435355 -59.56902694435355
+isrep D1_7_62__H1.json identical -53.82986645276835 -53.82986645276835
+isrep D1_7_62__H4.json identical -53.51050519517742 -53.51050519517742
+isrep D3_7_62_b25__H3.json identical -51.69701317370613 -51.69701317370613
+isrep D3_7_62_b25__H4.json identical -50.4690284461127 -50.4690284461127
+isrep identical 13
+C1 s7 H0 first100 identical
+C1 s43 H0 first100 identical
+C1 s7 H1 first100 identical
+C1 s43 H1 first100 identical
+C1 s7 H2 first100 identical
+C1 s43 H2 first100 identical
+C1 s7 H3 first100 identical
+C1 s43 H3 first100 identical
+C1 s7 H4 first100 identical
+C1 s43 H4 first100 identical
+C1 s7 H3V first100 identical
+C1 s43 H3V first100 identical
+C1 s7 H4H first100 identical
+C1 s43 H4H first100 identical
+C1 s7 H5 first100 identical
+C1 s43 H5 first100 identical
+matched D1_7_62__H0__n20.npy first20 identical
+matched D1_7_62__H1__n20.npy first20 identical
+matched D1_7_62__H2__n20.npy first20 identical
+matched D1_7_62__H3V__n20.npy first20 identical
+matched D1_7_62__H3__n20.npy first20 identical
+matched D1_7_62__H4__n20.npy first20 identical
+matched D1_7_62_r75__H0__n20.npy first20 identical
+matched D1_7_62_r75__H1__n20.npy first20 identical
+matched D1_7_62_r75__H2__n20.npy first20 identical
+matched D1_7_62_r75__H3V__n20.npy first20 identical
+matched D1_7_62_r75__H3__n20.npy first20 identical
+matched D1_7_62_r75__H4__n20.npy first20 identical
+matched D3_7_62_b25__H0__n20.npy first20 identical
+matched D3_7_62_b25__H1__n20.npy first20 identical
+matched D3_7_62_b25__H2__n20.npy first20 identical
+matched D3_7_62_b25__H3V__n20.npy first20 identical
+matched D3_7_62_b25__H3__n20.npy first20 identical
+matched D3_7_62_b25__H4__n20.npy first20 identical

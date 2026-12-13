@@ -1,0 +1,23 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Ricardo Pinho
+
+The text, code and results in this repository are licensed under CC BY 4.0:
+https://creativecommons.org/licenses/by/4.0/legalcode
+You may share and adapt them for any purpose, provided you give appropriate credit, link to the licence and indicate changes.
+
+code/model.py and code/test_c1.py are the same author's BTO/BFO forward model and tests, included unchanged. They contain
+third-party data transcribed from Ashton et al. 2015 (CC BY 3.0, https://creativecommons.org/licenses/by/3.0/): the Table 1
+message values (also in code/lib.py), satellite positions and velocities and the AES ground position (Tables 2 and 4), the
+BTO calibration and bias (Table 3), the BFO bias (Table 5) and the Table 9 BFO terms (also in code/c2_check.py). Those values
+remain under the article's licence, with credit as below. model.py also contains wind and magnetic routines that no script
+here uses.
+
+Sources credited:
+- C. Ashton, A. Shuster Bruce (Alan), G. Colledge, M. Dickinson (2015). The Search for MH370. Journal of Navigation 68(1):1-22.
+  DOI 10.1017/S037346331400068X (open access). Message values (Table 1), satellite states, calibration and BFO terms.
+- I. D. Holland (2017). MH370 Burst Frequency Offset Analysis and Implications on Descent Rate at End-of-Flight.
+  arXiv:1702.02432. Log-on transient priors.
+- S. Davey, N. Gordon, I. Holland, M. Rutten, J. Williams (2016). Bayesian Methods in the Search for MH370. Springer,
+  open access under CC BY-NC 4.0 (OAPEN handle 20.500.12657/27976). Noise values used in the post-hoc sensitivity.
+- V. Iannello, radiantphysics.com, posts of 2017-02-21 and 2017-03-02. Lateral-offset hypothesis.

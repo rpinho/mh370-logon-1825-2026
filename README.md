@@ -4,8 +4,7 @@
 
 ## Corrections (v1.1, 2026-12-14)
 
-An independent citation audit found one error in how this release described the DSTG book. I checked it against the book
-and fixed it:
+An independent citation audit found errors in how this release described two sources. I checked them and fixed them:
 
 - PRIOR_ART.md said DSTG assigns 62 µs to the 18:25:27 R600 request BTO and keeps that delay in its fit, in contrast with
   Iannello. That is wrong. DSTG Table 10.1 (Davey et al. 2016, p. 88) has no 18:25:27 entry. For 18:25 it fits the 18:25:34
@@ -14,6 +13,9 @@ and fixed it:
   paragraph below and RESULT.md section 6 now say this. `referee/RESPONSE.md` keeps the old wording as part of the review record.
 - The Malaysian Safety Investigation Report entry in PRIOR_ART.md is now read directly (§2.5.3, Figs 2.5B and 2.5C), not
   only cited through the referee.
+- PRIOR_ART.md put Iannello's view that the offset is unnecessary without N571 in his 21 Feb 2017 article. It is in his
+  comment on that post of 23 Feb 2017 ("Without the N571 assumption, the need for the lateral offset disappears."), and
+  the entry now says so.
 
 The audit also said the "about 3 minutes" settling time comes from the Safety Investigation Report and not from Holland.
 Holland 2017 §V-A does say log-ons 6 and 7 "suggest a settling behavior of approximately 3 minutes duration", so that

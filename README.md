@@ -2,6 +2,25 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162534.svg)](https://doi.org/10.5281/zenodo.25162534)
 
+## Corrections (v1.1, 2026-12-14)
+
+An independent citation audit found one error in how this release described the DSTG book. I checked it against the book
+and fixed it:
+
+- PRIOR_ART.md said DSTG assigns 62 µs to the 18:25:27 R600 request BTO and keeps that delay in its fit, in contrast with
+  Iannello. That is wrong. DSTG Table 10.1 (Davey et al. 2016, p. 88) has no 18:25:27 entry. For 18:25 it fits the 18:25:34
+  anomalous R1200 BTO with σ 43 µs. The 62 µs is DSTG's general σ for R600 messages (§5.2, p. 27). Neither DSTG nor Iannello
+  fits the request delay, so our 62 µs row is a sensitivity of ours, not a reproduction of DSTG. PRIOR_ART.md, the prior-art
+  paragraph below and RESULT.md section 6 now say this. `referee/RESPONSE.md` keeps the old wording as part of the review record.
+- The Malaysian Safety Investigation Report entry in PRIOR_ART.md is now read directly (§2.5.3, Figs 2.5B and 2.5C), not
+  only cited through the referee.
+
+The audit also said the "about 3 minutes" settling time comes from the Safety Investigation Report and not from Holland.
+Holland 2017 §V-A does say log-ons 6 and 7 "suggest a settling behavior of approximately 3 minutes duration", so that
+attribution stays. The report gives three minutes too.
+
+No code, data or result changed.
+
 Status: two rounds of blind clean-room AI referee review (`referee/R1_REFEREE_REPORT.md`, `referee/R2_REFEREE_REPORT.md`,
 `referee/RESPONSE.md`): R1 REVISE with 3 fatal items, all addressed; R2 REVISE with no fatal items. R2's non-fatal fixes are applied
 here and were not re-reviewed. Not peer-reviewed. The pre-registration is FREEZE.md, which is unchanged and is an author-reported internal freeze with
@@ -96,7 +115,8 @@ dropped, 62 µs on the request BTO and a 25 Hz bias, and −4.1 with those setti
 ## Prior art and novelty
 
 Ashton et al. 2015 retain the 18:25:27 request BFO and caution about the BFOs that follow, through 18:28:15. The DSTG book (Davey et
-al. 2016, Table 2.1) excludes the log-on BFO and uses the 18:25/18:28 BTOs and the 18:28 BFO. Holland 2017 documents the transient
+al. 2016, Tables 2.1 and 10.1) excludes the log-on BFO and uses the 18:25:34 BTO (anomalous R1200, σ 43 µs), the 18:28 BTOs and the 18:28 BFO; it
+does not fit the 18:25:27 request delay. Holland 2017 documents the transient
 and questions the reception quality of the request burst. Iannello (2015 proposal with others, recalled in 2017) and
 Godfrey (2015) discussed 10 to 12 NM offsets right of or north of N571. Details: PRIOR_ART.md. **Novelty: incremental.** Within the search
 performed, I found no published five-hypothesis evidence comparison with a separability control; joint BTO/BFO Bayesian inference is not new. The contribution is the quantified dependence of

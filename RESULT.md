@@ -217,7 +217,8 @@ the other hypotheses (§3), which mainly adds noise to individual classification
 
 See PRIOR_ART.md. In short:
 - Ashton 2015 (§5.3, Table 6) retains the 18:25:27 request BFO and cautions about the BFOs that follow, through 18:28:15.
-- DSTG (2016, Table 2.1) excludes the log-on BFO and uses the 18:25/18:28 BTOs and the 18:28 BFO, within its own Bayesian trajectory inference.
+- DSTG (2016, Tables 2.1 and 10.1) excludes the log-on BFO and uses the 18:25:34 BTO (anomalous R1200, σ 43 µs), the 18:28 BTOs and the 18:28 BFO,
+  within its own Bayesian trajectory inference. It does not fit the 18:25:27 request delay.
 - Holland (2017) documents the transient and questions the reception quality of the first (request) burst.
 - Iannello (2015 proposal with others, recalled in 2017) proposed a 12 NM right offset. In March 2017 he still entertained a timed offset.
 - Godfrey's July 2015 model on Duncan Steel's site discussed a 10 NM offset north of N571 and compatibility with the 18:28 BFO.

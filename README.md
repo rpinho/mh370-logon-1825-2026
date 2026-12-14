@@ -1,6 +1,8 @@
 # MH370 18:25 to 18:28 UTC SATCOM log-on: what the BTOs and BFOs can and cannot tell apart
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162534.svg)](https://doi.org/10.5281/zenodo.25162534)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25210421.svg)](https://doi.org/10.5281/zenodo.25210421)
+
+Latest version: [10.5281/zenodo.25210421](https://doi.org/10.5281/zenodo.25210421) · all versions: [10.5281/zenodo.25162533](https://doi.org/10.5281/zenodo.25162533)
 
 ## Corrections (v1.1, 2026-12-14)
 

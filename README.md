@@ -16,6 +16,8 @@ An independent citation audit found errors in how this release described two sou
 - PRIOR_ART.md put Iannello's view that the offset is unnecessary without N571 in his 21 Feb 2017 article. It is in his
   comment on that post of 23 Feb 2017 ("Without the N571 assumption, the need for the lateral offset disappears."), and
   the entry now says so.
+- After a blind review of these corrections, rows and sentences that cite "DSTG R600" for the 62 µs case now add
+  "σ value only; DSTG does not fit this delay" (README results table, the RESULT.md summary and its post-hoc table).
 
 The audit also said the "about 3 minutes" settling time comes from the Safety Investigation Report and not from Holland.
 Holland 2017 §V-A does say log-ons 6 and 7 "suggest a settling behavior of approximately 3 minutes duration", so that
@@ -81,7 +83,7 @@ Prior-bank values except the rows marked IS (replicated importance sampling). Ba
 | σ_BTO 20 µs | +5.6 | +7.5 |
 | σ_BTO 45 µs | +0.1 | +1.1 |
 | request BTO σ 43 µs | +0.4 | +1.5 |
-| **request BTO σ 62 µs (DSTG R600, post hoc)** | **−0.3** (4.3 Hz: +0.4) | **+0.6** (4.3 Hz: +1.3, bank only) |
+| **request BTO σ 62 µs (DSTG R600; σ value only, DSTG does not fit this delay; post hoc)** | **−0.3** (4.3 Hz: +0.4) | **+0.6** (4.3 Hz: +1.3, bank only) |
 | request BTO dropped | −1.1 | |
 | BFOs plus request BTO only | −1.7 | |
 | time-correlated BFO errors ρ 0.75 (31 / 62 µs), IS | +1.5 / −0.3 | |

@@ -31,7 +31,7 @@ the empirical rule (descent/transient 76.0% / 83.5%, turn/transient 78.0% / 84.5
 The straight-flight result below (ln B ≈ −16.5 against the transient and −18.2 against the offset) is **exploratory**. It rests on a
 one-sided false-alarm argument that the frozen rule does not allow.
 
-**Offset vs transient.** The frozen estimate is +1.6. With DSTG's R600 noise of 62 µs on the request BTO it is −0.3, and a matched
+**Offset vs transient.** The frozen estimate is +1.6. With DSTG's R600 noise of 62 µs on the request BTO (σ value only; DSTG does not fit this delay) it is −0.3, and a matched
 control at 62 µs also fails the empirical rule (75.5% / 85.0%, n = 200 per generator; 151/200 has a 95% Wilson interval of about 69 to 81%,
 so this is the realised decision of that run, not a population claim). This is a statement about the six retained bursts under the stated models and priors. It does not mean the two hypotheses can never be distinguished.
 
@@ -90,7 +90,7 @@ This argument suggests that something acted on the 18:27 BFOs. It does not satis
 | variant | straight | offset | turn | descent | H3V | transient+offset |
 |---|---|---|---|---|---|---|
 | frozen (D1, 7 Hz, 31 µs) | −16.5 | +1.6 | −4.5 | −17.3 | −1.0 | +3.5 |
-| request BTO 62 µs (DSTG R600) | −17.0 | −0.3 | −6.8 | −17.9 | −1.0 | +1.8 |
+| request BTO 62 µs (DSTG R600; σ value only, DSTG does not fit this delay) | −17.0 | −0.3 | −6.8 | −17.9 | −1.0 | +1.8 |
 | 62 µs + 25 Hz BFO bias | −10.9 | 0.0 | −6.7 | −7.4 | −1.3 | +2.5 |
 | D3 (request BFO dropped), 62 µs + 25 Hz | −9.1 | +0.4 | −1.3 | −1.2 | −1.0 | +2.1 |
 | time-correlated BFO errors ρ = 0.75 (31 µs) | −7.1 | +1.5 | −2.8 | −8.5 | −2.5 | +2.4 |
